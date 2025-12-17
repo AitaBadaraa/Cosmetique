@@ -1,0 +1,149 @@
+body{
+    margin: 0;
+}
+header{
+    background-image: linear-gradient(45deg, rgba(0, 0, 0, 0.405), rgba(0, 0, 0, 0.416)), url(image_1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    height: 100vh;
+    margin:  0 -8px;
+    padding: 20px 0;
+    border-top-left-radius: 10px 10px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 20px;
+    padding: 30px;
+    color: white;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+} 
+header nav ul a{
+    text-decoration: none;
+    color: white;
+}    
+h1{
+    color: white;
+    font-size: 56px;
+    padding: 20px 290px 0 350px;
+    font-weight: normal;
+    
+} 
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+}
+div #test1,#test2{
+    color: white;
+    text-decoration: none;
+    margin: 2px;
+   /* margin-top: 50px;*/
+    margin-left: 280px;
+    /*padding: 20px 20px;*/
+    gap: 50px;
+}
+#test1{
+    padding: 22px;
+    background-color: rgb(28, 28, 171);
+    margin-right: 70px;
+}
+#test2{
+    border: 2px solid white;
+    padding: 20px;
+    margin-left: 7w0px;
+
+}
+div img{
+    height: 150px;
+    padding: 0px;
+}
+h3{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(39, 112, 221, 0.931);
+    font-weight: 500;
+}
+#p1{
+    display: flex;
+    /*text-align: center;
+    margin-bottom: -1000px;*/
+    /*padding: 60px;*/
+}
+.test3{
+    padding: 50px;
+}
+.test5{
+    color: rgb(144, 144, 145);
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+a{
+    text-decoration: none;
+    color: rgba(36, 102, 200, 0.931);
+}
+#test6{
+    background-color: hsla(192, 45%, 89%, 0.973);
+}
+#test7{
+    text-align: center;
+    margin: 15% 0;
+   
+}
+hr{
+    width: 100px;
+    border: 2px solid rgba(39, 112, 221, 0.931);
+}
+#test11{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: -20px;
+    column-gap: 15%;
+    margin:100px 0;
+}
+#test8{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+section div img{
+    height: 400px;
+}
+#test9{
+
+   /* margin: 0 0 0 30px;*/
+    /*margin-left: 40%; 
+    max-width: 400px;
+    padding-left: 10ox;*/
+ }
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    color: rgba(39, 112, 221, 0.931);
+    font-weight: normal;
+    margin-bottom: 50px;
+}
+div ul{
+    display: unset;
+    list-style: none;
+    padding-left: 0;
+    margin-top: 0 0 40px 40px;
+}
+div ul li{
+    font-size: 16px;
+    color: #333;
+    margin-bottom:
+}
+#test12{
+    display: flex;
+    flex-direction: row-reverse;
+}
+#test14{
+   padding-right: 150px;
+}

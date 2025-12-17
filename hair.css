@@ -1,0 +1,164 @@
+*{
+    scroll-behavior: smooth;
+ 
+}
+body{
+    margin: 0;
+    background-color: #c29b99;
+    height: 550vh;
+    overflow-x: hidden;
+}
+.p10{
+    width: 100%;
+    height: 66px;
+    background-color:#43191c;
+    margin-top: -2%;
+
+}
+.p10 p{
+    color: #c29b99;
+    font-size: 20px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: -3%;
+    font-weight: bold;
+    
+} 
+.p10 a{
+    color: #c29b99;
+    text-decoration: none;
+
+}
+.p10 img{
+    width: 50px;
+    height: 50px;
+    
+}
+#p1{
+    font-family: 'Algerian';
+    background-color: #43191c;
+    margin: -20px;
+    width: 218vh;
+    height: 22vh;
+}
+ul{
+    list-style: none;
+    display: flex;
+    font-size: 18px;
+}
+ul li{
+    padding: 25px;
+    margin-right: -20px;
+}
+ul a{
+    text-decoration: none;
+    color: #c29b99;
+}
+h1{
+    font-size: 40px;
+    margin: 0 40px;
+    margin-top: -3%;
+    padding: 5px 300px 0 350px ;
+    text-align: center;
+    color: #c29b99;
+}
+header{
+    border: 1rem solid rgb(85, 48, 48);
+}
+h2{
+    font-family: 'Algerian';
+    font-size: 30px;
+    margin-left: 40%;
+}
+h3{
+    text-align: center;
+    font-size: 40px;
+}
+p{
+    font-family: lucida calligraphy;
+    font-size: 15px;
+    margin-left: 15%;
+    font-weight: bold;
+}
+/* #aita{
+   row-gap: 10%;
+} */
+/* #bintou{
+    display: flex;
+    gap: 2px;
+    justify-content: space-around;
+    height: 100vh;
+    width: 80vh;
+
+} */
+#p0 p,#p3 p,#p5 p,#p6 p,#p7 p,#p8 p{
+    margin-top: -35%;
+    font-size: 18px;
+    text-align: center;
+}
+#p0,#p3,#p5,#p6,#p7,#p8{
+    display: flex;
+    margin-top: 3%;
+    justify-content: space-around;
+}
+.p1{
+    height: 50vh;
+    width: 50vh;
+    border: 10px solid rgb(240, 228, 228);
+    padding-bottom: 120px;
+    border-radius: 10px;
+}
+#p2{
+    margin-top: 10%;
+
+}
+.p4{
+    height: 50vh;
+    width: 50vh;
+    border: 10px solid rgb(240, 228, 228);
+    padding-bottom: 120px;
+    border-radius: 10px;
+}
+.container{
+    margin-top: 7%;
+}
+.test0{
+    font-size: 30px;
+    text-align: center;
+    text-decoration: underline;
+}
+.test1{
+    text-align: center;
+    margin-top: 3%;
+    display: flex;
+    gap: 3px;
+}
+.test1 a{
+    text-decoration: none;
+    color: black;
+}
+.test2{
+    border: 3px solid rgb(85, 48, 48);
+    padding: 14px;
+    /* margin-right: 19%; */
+    /* margin-bottom: -10px; */
+}
+.test3{
+    border: 3px solid rgb(85, 48, 48);
+    /* padding-top: -3%; */
+    padding: 14px;
+    /* margin-right: 5%; */
+    margin-top: 3%;
+}
+#test4{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 8px 19px;
+    background-color: rgb(211, 166, 166);
+    color: black;
+    border-radius: 40%;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 4px 6px black;
+}

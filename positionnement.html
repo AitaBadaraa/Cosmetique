@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Positionnement CSS</title>
+    <meta charset="UTF-8">
+    <style>
+        body{
+            background-color: rgb(208, 207, 209);
+        }
+        img{
+            margin-right: 20px;
+            width: 200px;
+        }
+        #div{
+            position: relative;
+            top: 250px;
+        }
+        #img1{
+            position: fixed;
+            top: 400px;
+        }
+        #img2{
+            position: absolute;
+        }
+        #img3{
+            position: relative;
+            z-index: auto;
+            opacity: 50%;
+        }
+        #img4{
+            font-size: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <img src="aita1.jpg" alt="" id="img1">
+    </div>
+    <img src="aita3.jpg" alt="" id="img2">
+    <img src="aita1.jpg" alt="" id="img3">
+    <header>
+        <h2>Welcome</h2>
+        <button>Click</button>
+        <img src="image de fond.jpg" alt="img4">
+    </header>
+</body>
+</html>
